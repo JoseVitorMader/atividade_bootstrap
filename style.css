@@ -1,0 +1,34 @@
+ .fuuto {
+    font-family: 'Permanent Marker', cursive;
+}
+.tanamedida {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #f5576c;
+}
+
+.saas {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.saas:hover, .saas:focus {
+    color: #f5576c;
+    text-decoration: underline;
+}
+
+.card-body .btn-link {
+    margin-top: auto;
+    margin-bottom: 0.5rem;
+    align-self: flex-start;
+    z-index: 1;
+}
+.card-body .btn-primary {
+    align-self: flex-end;
+}
+.card-body.d-flex.flex-column {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
